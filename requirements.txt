@@ -1,0 +1,13 @@
+# M1 baseline stack — CSP + LDA on BCI IV-2a via MOABB
+mne
+moabb
+scikit-learn
+numpy
+pandas
+matplotlib
+scipy
+
+# M2 — uncomment when starting the second milestone
+# pyriemann
+# torch
+# braindecode
