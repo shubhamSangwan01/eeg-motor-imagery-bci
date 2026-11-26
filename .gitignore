@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data — downloaded via MOABB, never committed
+data/*
+!data/README.md
+*.fif
+*.gdf
+*.edf
+*.set
+*.mat
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# MOABB / MNE cache
+.mne/
+~/mne_data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
